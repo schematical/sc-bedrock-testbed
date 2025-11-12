@@ -1,0 +1,40 @@
+{
+  "tools": [
+    {
+      "toolSpec": {
+        "name": "set_filters",
+        "description": "Select store filters based on the users 'Smart Filters' prompt. ",
+        "inputSchema": {
+          "json": {
+            "type": "object",
+            "properties": {
+              "size": {
+                "type": "string",
+                "description": "Shoe size"
+              },
+              "color": {
+                "type": "string",
+                "description": "Shoe color"
+              },
+              "type": {
+                "type": "string",
+                "description": "Shoe type(Ex: High top)",
+                "data": {
+                  "enum": ["highheels", "tennis", "dress"]
+                }
+              },
+              "priceMin": {
+                "type": "integer",
+                "description": "Price Max"
+              },
+              "priceMax": {
+                "type": "integer",
+                "description": "Price Min"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
